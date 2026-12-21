@@ -156,6 +156,11 @@ span.highlight {
   width:35%;vertical-align:middle";
 }
 
+/* text column next to a cover: extra gap between cover and text */
+.paper-item-img + td {
+  padding-left: 12px;
+}
+
 .paper-item-img img{
   width: 100%; height: auto; max-width: 100%; 
 }
